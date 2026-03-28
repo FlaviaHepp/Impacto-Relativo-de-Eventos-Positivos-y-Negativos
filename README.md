@@ -98,3 +98,66 @@ Este insight no mide si un evento es bueno o malo, mide qué tan en serio se lo 
 
 ## 👤Autora
 Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
+
+***
+📊 **No todas las noticias impactan igual… incluso en la misma acción.**
+
+Cuando analizamos eventos en el mercado, solemos asumir:
+
+👉 Buenas noticias → sube
+👉 Malas noticias → baja
+
+Pero la realidad es más interesante:
+
+🧠 **Cada tipo de evento tiene un impacto distinto… incluso dentro del mismo activo.**
+
+---
+
+📈 En este análisis medí:
+
+👉 El rendimiento promedio del precio tras distintos eventos:
+
+* Ganancias 📊
+* Problemas regulatorios ⚖️
+* Acuerdos comerciales 🤝
+
+---
+
+⚠️ Pregunta clave:
+
+👉 Para una acción como NVDA,
+¿qué mueve más el precio?
+
+* ¿Las buenas noticias (earnings)?
+* ¿O las malas (riesgo regulatorio)?
+
+---
+
+💡 Resultado conceptual:
+
+👉 No todos los eventos tienen el mismo “peso”
+👉 Algunos generan movimientos consistentes
+👉 Otros tienen impacto más débil o irregular
+
+---
+
+🚨 Insight clave:
+**El mercado no reacciona solo a si la noticia es buena o mala…
+reacciona a qué tipo de noticia es.**
+
+---
+
+🔍 ¿Qué permite este análisis?
+
+✔️ Entender qué eventos realmente mueven un activo
+✔️ Priorizar señales más relevantes
+✔️ Diseñar estrategias event-driven más precisas
+
+---
+
+📉 Porque en trading, no alcanza con seguir noticias…
+hay que saber **cuáles importan de verdad**.
+
+---
+
+#Quant #Trading #DataScience #EventDriven #Earnings #RiskManagement #Finanzas
